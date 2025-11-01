@@ -1,0 +1,49 @@
+{
+    "name": "teknyo/laravel-settings-manager",
+    "description": "Easily manage app settings stored in DB or JSON file",
+    "type": "library",
+    "license": "MIT",
+    "keywords": [
+        "laravel",
+        "authentication",
+        "security",
+        "logging",
+        "audit"
+    ],
+    "authors": [
+        {
+            "name": "Teknyo.lk",
+            "email": "info@teknyo.lk"
+        }
+    ],
+    "require": {
+        "php": "^8.1|^8.2|^8.3|^8.4",
+        "illuminate/support": "^10.0|^11.0|^12.0",
+        "jenssegers/agent": "^2.6",
+        "guzzlehttp/guzzle": "^7.0"
+    },
+    "require-dev": {
+        "orchestra/testbench": "^8.0|^9.0",
+        "phpunit/phpunit": "^10.0",
+        "mockery/mockery": "^1.5"
+    },
+    "autoload": {
+        "psr-4": {
+            "Teknyo\\SettingsManager\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Teknyo\\SettingsManager\\Tests\\": "tests/"
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "Teknyo\\SettingsManager\\SettingsManagerServiceProvider"
+            ]
+        }
+    },
+    "minimum-stability": "dev",
+    "prefer-stable": true
+}
